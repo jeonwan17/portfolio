@@ -58,4 +58,4 @@ https://unpkg.com/aos@2.3.1/dist/aos.css
 
 6. 배포 주소
 
-배포 후 실제 홈페이지 주소 작성
+https://github.com/jeonwan17/portfolio

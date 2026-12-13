@@ -1,0 +1,29 @@
+
+.back {
+    display: block;
+    margin-top: 20px;
+    color: #3265aa;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    table {
+        width: 100%;
+    }
+
+    td input[type="text"],
+    td input[type="password"],
+    td input[type="email"] {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    td:first-child {
+        white-space: nowrap;
+    }
+}

@@ -1,0 +1,110 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f6f8;
+    font-family: Arial, sans-serif;
+    padding: 30px 0;
+}
+
+#profile-card {
+    width: 350px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 0 auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    font-size: 22px;
+    display: inline-block;
+    margin-right: 8px;
+    color: #222222;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background-color: #eef0ff;
+    color: blue;
+    margin-right: 4px;
+}
+
+.badge.status {
+    background-color: #e5faf3;
+    color: #009b75;
+}
+
+.bio {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 22px;
+    color: #333333;
+    margin-top: 18px;
+    margin-bottom: 20px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #f2f3f5;
+    color: #344054;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 7px 11px;
+    border-radius: 20px;
+    margin-right: 6px;
+    margin-bottom: 4px;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    background-color: #2962ed;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #2962ed;
+    margin-top: 10px;
+}
+
+.btn:first-of-type {
+    margin-top: 24px;
+}
+
+.btn-secondary {
+    background-color: #f2f3f5;
+    color: #344054;
+    border: 1px solid #ccd2da;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    padding: 16px;
+    color: #3265aa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 375px) {
+    #profile-card {
+        max-width: calc(100% - 24px);
+    }
+}

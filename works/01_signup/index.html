@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <h3>회원가입</h3>
+
+    <form>
+        <table border="1">
+
+            <tr>
+                <td>이름</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+
+            <tr>
+                <td>아이디</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+
+            <tr>
+                <td>비밀번호</td>
+                <td>
+                    <input type="password">
+                </td>
+            </tr>
+
+            <tr>
+                <td>비밀번호 확인</td>
+                <td>
+                    <input type="password">
+                </td>
+            </tr>
+
+            <tr>
+                <td>이메일</td>
+                <td>
+                    <input type="email">
+                </td>
+            </tr>
+
+            <tr>
+                <td>취미</td>
+                <td>
+                    <input type="checkbox">독서
+                    <input type="checkbox">요리
+                    <input type="checkbox">조깅
+                    <input type="checkbox">수영
+                    <input type="checkbox">취침
+                </td>
+            </tr>
+
+            <tr>
+                <td>전공</td>
+                <td>
+                    <input type="radio" name="ss">국어
+                    <input type="radio" name="ss">영어
+                    <input type="radio" name="ss">수학
+                    <input type="radio" name="ss">디자인
+                </td>
+            </tr>
+
+            <tr>
+                <td>전화번호</td>
+                <td>
+                    <select>
+                        <option>SKT</option>
+                        <option>KT</option>
+                        <option>LG U+</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="전송">
+                    <input type="reset" value="초기화">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+    <a href="../../b.html" class="back">
+        포트폴리오로 돌아가기
+    </a>
+
+    <script>
+        const form = document.querySelector('form');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('회원가입 양식 실습입니다.');
+        });
+    </script>
+
+</body>
+
+</html>
